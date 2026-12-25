@@ -1,0 +1,22 @@
+{
+  "name": "little-coder-chopper",
+  "version": "0.1.0",
+  "description": "A little-coder (pi) extension: long tool results are cut down to the exact sentences the current task needs, by the chopper (a 0.14B encoder, ONNX on the CPU); the full text stays one call away.",
+  "type": "module",
+  "license": "MIT",
+  "main": "index.ts",
+  "engines": {
+    "node": ">=22.19"
+  },
+  "dependencies": {
+    "@huggingface/tokenizers": "^0.2.0",
+    "onnxruntime-node": "1.23.2"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wiiiktor/little-coder-chopper"
+  }
+}
