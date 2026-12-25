@@ -1,0 +1,29 @@
+diff --git a/benchmarks/gaia.py b/benchmarks/gaia.py
+index 5067e78..06d6c49 100644
+--- a/benchmarks/gaia.py
++++ b/benchmarks/gaia.py
+@@ -155,6 +155,10 @@ def _stage_attachment(task: dict, dataset_root: Path, work: Path) -> Path | None
+     return work
+ 
+ 
++# local measurement patch: tools an extra extension adds (e.g. ChopperFull) join the allow-list
++ALLOWED_TOOLS = ALLOWED_TOOLS + [t for t in os.environ.get("LC_EXTRA_TOOLS", "").split(",") if t]
++
++
+ def _run_task(
+     task: dict,
+     model: str,
+diff --git a/benchmarks/rpc_client.py b/benchmarks/rpc_client.py
+index cfc93bd..90d02e3 100644
+--- a/benchmarks/rpc_client.py
++++ b/benchmarks/rpc_client.py
+@@ -46,6 +46,9 @@ def _extension_paths() -> list[str]:
+     for child in sorted(ext_dir.iterdir()):
+         if child.is_dir() and (child / "index.ts").exists():
+             paths.append(str(child / "index.ts"))
++    # local measurement patch: extra extensions (e.g. the chopper) after the bundled set
++    for extra in filter(None, os.environ.get("LC_EXTRA_EXTENSIONS", "").split(os.pathsep)):
++        paths.append(extra)
+     return paths
+ 
+ 

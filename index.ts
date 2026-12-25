@@ -22,7 +22,7 @@ import { loadChopper, splitPassages } from "./model.ts";
 //   CHOPPER_VARIANT    small (0.14B, default) or base (0.31B, slower, a little more accurate)
 //   CHOPPER_THREADS    CPU threads for the model (default: onnxruntime's choice)
 //   CHOPPER_MAX_PASSAGES  read at most this many ~1,000-character pieces, the ones sharing most words with the
-//                      question (default 0 = all; 12 roughly halves the time on a 25K-character page)
+//                      question (default 12: a 25K-character page in ~5 s instead of ~18 s; 0 = read all of it)
 //   CHOPPER_OFF=1      load but leave every result untouched (to measure without it)
 
 const TOOLS = new Set(
@@ -31,7 +31,7 @@ const TOOLS = new Set(
 const MIN_CHARS = Number(process.env.CHOPPER_MIN_CHARS ?? 6000);
 const VARIANT = process.env.CHOPPER_VARIANT ?? "small";
 const THREADS = Number(process.env.CHOPPER_THREADS ?? 0);
-const MAX_PASSAGES = Number(process.env.CHOPPER_MAX_PASSAGES ?? 0); // 0 = read every passage
+const MAX_PASSAGES = Number(process.env.CHOPPER_MAX_PASSAGES ?? 12); // 0 = read every passage
 const PAGE = 8000; // characters ChopperFull returns per call
 const LINES = new Set(["read", "bash"]); // results kept in whole lines (code, logs) rather than sentences
 
