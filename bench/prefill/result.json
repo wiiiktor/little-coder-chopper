@@ -1,0 +1,935 @@
+{
+ "summary": {
+  "pages": 92,
+  "full_tok": 5460.086956521739,
+  "kept_tok": 330.0108695652174,
+  "full_prefill_ms": 4517.210695652174,
+  "kept_prefill_ms": 451.60385869565215,
+  "saved_prefill_ms": 4065.606836956522,
+  "chop_ms": 5275.173913043478,
+  "full_decode_ms_per_tok": 13.738989130434783,
+  "kept_decode_ms_per_tok": 13.826728260869565
+ },
+ "rows": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Monte_Carlo",
+   "chop_ms": 5154,
+   "full_tok": 7133,
+   "full_prefill_ms": 5944.732,
+   "kept_tok": 317,
+   "kept_prefill_ms": 683.886,
+   "full_decode_ms_per_tok": 18.7073125,
+   "kept_decode_ms_per_tok": 17.231640625
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Chevrolet_Monte_Carlo",
+   "chop_ms": 6301,
+   "full_tok": 6625,
+   "full_prefill_ms": 5446.68,
+   "kept_tok": 302,
+   "kept_prefill_ms": 481.857,
+   "full_decode_ms_per_tok": 10.755171875,
+   "kept_decode_ms_per_tok": 13.042328125
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_people_who_have_walked_on_the_Moon",
+   "chop_ms": 7099,
+   "full_tok": 7731,
+   "full_prefill_ms": 6296.013,
+   "kept_tok": 302,
+   "kept_prefill_ms": 462.47,
+   "full_decode_ms_per_tok": 12.65946875,
+   "kept_decode_ms_per_tok": 11.31521875
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Stadio_Luigi_Ferraris",
+   "chop_ms": 7521,
+   "full_tok": 4675,
+   "full_prefill_ms": 3887.543,
+   "kept_tok": 294,
+   "kept_prefill_ms": 470.069,
+   "full_decode_ms_per_tok": 13.940359375,
+   "kept_decode_ms_per_tok": 10.244796875
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Genoa_CFC",
+   "chop_ms": 5238,
+   "full_tok": 5988,
+   "full_prefill_ms": 4864.275,
+   "kept_tok": 281,
+   "kept_prefill_ms": 432.25,
+   "full_decode_ms_per_tok": 14.016765625,
+   "kept_decode_ms_per_tok": 13.74065625
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Guangxu_Emperor",
+   "chop_ms": 5022,
+   "full_tok": 6373,
+   "full_prefill_ms": 5280.881,
+   "kept_tok": 280,
+   "kept_prefill_ms": 461.15,
+   "full_decode_ms_per_tok": 12.931484375,
+   "kept_decode_ms_per_tok": 14.62778125
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Dwight_Schrute",
+   "chop_ms": 4503,
+   "full_tok": 5511,
+   "full_prefill_ms": 4561.116,
+   "kept_tok": 266,
+   "kept_prefill_ms": 432.355,
+   "full_decode_ms_per_tok": 14.12278125,
+   "kept_decode_ms_per_tok": 14.76375
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Beta_vulgaris",
+   "chop_ms": 5611,
+   "full_tok": 6694,
+   "full_prefill_ms": 5485.458,
+   "kept_tok": 286,
+   "kept_prefill_ms": 456.699,
+   "full_decode_ms_per_tok": 10.829421875,
+   "kept_decode_ms_per_tok": 16.288703125
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Betanin",
+   "chop_ms": 6317,
+   "full_tok": 4347,
+   "full_prefill_ms": 3655.88,
+   "kept_tok": 253,
+   "kept_prefill_ms": 403.603,
+   "full_decode_ms_per_tok": 10.269796875,
+   "kept_decode_ms_per_tok": 14.4601875
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Naoko_Takeuchi",
+   "chop_ms": 5656,
+   "full_tok": 6291,
+   "full_prefill_ms": 5048.819,
+   "kept_tok": 370,
+   "kept_prefill_ms": 483.244,
+   "full_decode_ms_per_tok": 13.67134375,
+   "kept_decode_ms_per_tok": 10.0746875
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Yoshihiro_Togashi",
+   "chop_ms": 5524,
+   "full_tok": 7319,
+   "full_prefill_ms": 8113.009,
+   "kept_tok": 395,
+   "kept_prefill_ms": 561.651,
+   "full_decode_ms_per_tok": 16.532328125,
+   "kept_decode_ms_per_tok": 12.038328125
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Social_Democratic_Party_of_Finland",
+   "chop_ms": 4046,
+   "full_tok": 5630,
+   "full_prefill_ms": 4596.727,
+   "kept_tok": 260,
+   "kept_prefill_ms": 470.407,
+   "full_decode_ms_per_tok": 13.7808125,
+   "kept_decode_ms_per_tok": 16.700703125
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Parliament_of_Finland",
+   "chop_ms": 4765,
+   "full_tok": 5691,
+   "full_prefill_ms": 4651.256,
+   "kept_tok": 629,
+   "kept_prefill_ms": 767.561,
+   "full_decode_ms_per_tok": 13.754421875,
+   "kept_decode_ms_per_tok": 9.153625
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Pterostichinae",
+   "chop_ms": 6154,
+   "full_tok": 2845,
+   "full_prefill_ms": 2430.964,
+   "kept_tok": 445,
+   "kept_prefill_ms": 644.349,
+   "full_decode_ms_per_tok": 13.599296875,
+   "kept_decode_ms_per_tok": 12.691890625
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Franco_Andrea_Bonelli",
+   "chop_ms": 2337,
+   "full_tok": 1449,
+   "full_prefill_ms": 1453.126,
+   "kept_tok": 214,
+   "kept_prefill_ms": 429.904,
+   "full_decode_ms_per_tok": 11.883734375,
+   "kept_decode_ms_per_tok": 16.40503125
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Natalie_Diaz_(poet)",
+   "chop_ms": 6485,
+   "full_tok": 6030,
+   "full_prefill_ms": 5127.08,
+   "kept_tok": 473,
+   "kept_prefill_ms": 654.138,
+   "full_decode_ms_per_tok": 16.493875,
+   "kept_decode_ms_per_tok": 13.570328125
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Dominique_Morisseau",
+   "chop_ms": 5527,
+   "full_tok": 4656,
+   "full_prefill_ms": 3974.173,
+   "kept_tok": 375,
+   "kept_prefill_ms": 589.162,
+   "full_decode_ms_per_tok": 14.185078125,
+   "kept_decode_ms_per_tok": 12.698203125
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Skeleton_Crew_(play)",
+   "chop_ms": 4389,
+   "full_tok": 2201,
+   "full_prefill_ms": 1976.87,
+   "kept_tok": 312,
+   "kept_prefill_ms": 554.094,
+   "full_decode_ms_per_tok": 10.1490625,
+   "kept_decode_ms_per_tok": 13.69825
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Christie%27s",
+   "chop_ms": 6250,
+   "full_tok": 6398,
+   "full_prefill_ms": 5183.835,
+   "kept_tok": 290,
+   "kept_prefill_ms": 494.161,
+   "full_decode_ms_per_tok": 14.5180625,
+   "kept_decode_ms_per_tok": 11.67246875
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Minamidait%C5%8Djima",
+   "chop_ms": 7742,
+   "full_tok": 4065,
+   "full_prefill_ms": 3435.363,
+   "kept_tok": 245,
+   "kept_prefill_ms": 472.729,
+   "full_decode_ms_per_tok": 11.465171875,
+   "kept_decode_ms_per_tok": 11.521078125
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Nuapada_district",
+   "chop_ms": 5260,
+   "full_tok": 6439,
+   "full_prefill_ms": 5267.325,
+   "kept_tok": 288,
+   "kept_prefill_ms": 501.701,
+   "full_decode_ms_per_tok": 14.869046875,
+   "kept_decode_ms_per_tok": 11.766890625
+  },
+  {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1238185078&action=raw",
+   "chop_ms": 4295,
+   "full_tok": 1936,
+   "full_prefill_ms": 1799.443,
+   "kept_tok": 454,
+   "kept_prefill_ms": 680.08,
+   "full_decode_ms_per_tok": 9.87959375,
+   "kept_decode_ms_per_tok": 14.59296875
+  },
+  {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1219361543&action=raw",
+   "chop_ms": 4755,
+   "full_tok": 5135,
+   "full_prefill_ms": 4312.711,
+   "kept_tok": 388,
+   "kept_prefill_ms": 560.358,
+   "full_decode_ms_per_tok": 11.819125,
+   "kept_decode_ms_per_tok": 10.28509375
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Tom_Daley",
+   "chop_ms": 5340,
+   "full_tok": 6525,
+   "full_prefill_ms": 5420.463,
+   "kept_tok": 321,
+   "kept_prefill_ms": 558.43,
+   "full_decode_ms_per_tok": 13.131390625,
+   "kept_decode_ms_per_tok": 13.102921875
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Usain_Bolt",
+   "chop_ms": 6229,
+   "full_tok": 7257,
+   "full_prefill_ms": 6257.248,
+   "kept_tok": 280,
+   "kept_prefill_ms": 506.402,
+   "full_decode_ms_per_tok": 14.918734375,
+   "kept_decode_ms_per_tok": 17.507234375
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Olympic_swimming_pool",
+   "chop_ms": 3167,
+   "full_tok": 1741,
+   "full_prefill_ms": 1677.277,
+   "kept_tok": 224,
+   "kept_prefill_ms": 456.55,
+   "full_decode_ms_per_tok": 13.105984375,
+   "kept_decode_ms_per_tok": 16.874609375
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/University_of_Prince_Edward_Island",
+   "chop_ms": 5306,
+   "full_tok": 5785,
+   "full_prefill_ms": 4876.413,
+   "kept_tok": 264,
+   "kept_prefill_ms": 531.519,
+   "full_decode_ms_per_tok": 12.586046875,
+   "kept_decode_ms_per_tok": 16.725953125
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Prince_of_Wales_College",
+   "chop_ms": 3409,
+   "full_tok": 1866,
+   "full_prefill_ms": 1713.852,
+   "kept_tok": 218,
+   "kept_prefill_ms": 476.967,
+   "full_decode_ms_per_tok": 10.048765625,
+   "kept_decode_ms_per_tok": 12.400859375
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Kokomo_(song)",
+   "chop_ms": 5553,
+   "full_tok": 7275,
+   "full_prefill_ms": 6012.79,
+   "kept_tok": 248,
+   "kept_prefill_ms": 499.5,
+   "full_decode_ms_per_tok": 16.130859375,
+   "kept_decode_ms_per_tok": 15.2395625
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_number_ones_of_1988",
+   "chop_ms": 8882,
+   "full_tok": 6490,
+   "full_prefill_ms": 5377.523,
+   "kept_tok": 596,
+   "kept_prefill_ms": 758.447,
+   "full_decode_ms_per_tok": 15.409953125,
+   "kept_decode_ms_per_tok": 13.353171875
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Ronald_Reagan",
+   "chop_ms": 5447,
+   "full_tok": 6539,
+   "full_prefill_ms": 5555.838,
+   "kept_tok": 553,
+   "kept_prefill_ms": 736.557,
+   "full_decode_ms_per_tok": 15.67590625,
+   "kept_decode_ms_per_tok": 11.636125
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2016_French_Open_%E2%80%93_Men%27s_singles",
+   "chop_ms": 10000,
+   "full_tok": 9385,
+   "full_prefill_ms": 7691.33,
+   "kept_tok": 529,
+   "kept_prefill_ms": 585.44,
+   "full_decode_ms_per_tok": 11.8505625,
+   "kept_decode_ms_per_tok": 14.6491875
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Djokovic%E2%80%93Murray_rivalry",
+   "chop_ms": 5499,
+   "full_tok": 6922,
+   "full_prefill_ms": 5627.421,
+   "kept_tok": 557,
+   "kept_prefill_ms": 602.639,
+   "full_decode_ms_per_tok": 12.29509375,
+   "kept_decode_ms_per_tok": 14.91971875
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Potsdam_Agreement",
+   "chop_ms": 4061,
+   "full_tok": 5208,
+   "full_prefill_ms": 4266.488,
+   "kept_tok": 244,
+   "kept_prefill_ms": 320.59,
+   "full_decode_ms_per_tok": 12.329984375,
+   "kept_decode_ms_per_tok": 16.392421875
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Wellington_Convention",
+   "chop_ms": 2189,
+   "full_tok": 1255,
+   "full_prefill_ms": 1158.98,
+   "kept_tok": 217,
+   "kept_prefill_ms": 303.318,
+   "full_decode_ms_per_tok": 10.15878125,
+   "kept_decode_ms_per_tok": 17.144453125
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Richard_Seddon",
+   "chop_ms": 5666,
+   "full_tok": 5891,
+   "full_prefill_ms": 4733.485,
+   "kept_tok": 684,
+   "kept_prefill_ms": 683.944,
+   "full_decode_ms_per_tok": 13.34078125,
+   "kept_decode_ms_per_tok": 13.04353125
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Wilhelm II",
+   "chop_ms": 4441,
+   "full_tok": 5790,
+   "full_prefill_ms": 4766.541,
+   "kept_tok": 269,
+   "kept_prefill_ms": 362.693,
+   "full_decode_ms_per_tok": 13.8370625,
+   "kept_decode_ms_per_tok": 11.016859375
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Columbine_High_School_massacre",
+   "chop_ms": 6315,
+   "full_tok": 6844,
+   "full_prefill_ms": 5595.09,
+   "kept_tok": 308,
+   "kept_prefill_ms": 392.066,
+   "full_decode_ms_per_tok": 17.6480625,
+   "kept_decode_ms_per_tok": 15.465953125
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2019_Wimbledon_Championships",
+   "chop_ms": 7174,
+   "full_tok": 7315,
+   "full_prefill_ms": 5948.7,
+   "kept_tok": 281,
+   "kept_prefill_ms": 384.119,
+   "full_decode_ms_per_tok": 15.97934375,
+   "kept_decode_ms_per_tok": 10.952375
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Novak_Djokovic",
+   "chop_ms": 6808,
+   "full_tok": 7032,
+   "full_prefill_ms": 5627.409,
+   "kept_tok": 357,
+   "kept_prefill_ms": 438.073,
+   "full_decode_ms_per_tok": 14.5649375,
+   "kept_decode_ms_per_tok": 15.153140625
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Wimbledon_Championships",
+   "chop_ms": 5033,
+   "full_tok": 5917,
+   "full_prefill_ms": 4750.253,
+   "kept_tok": 78,
+   "kept_prefill_ms": 213.12,
+   "full_decode_ms_per_tok": 14.93546875,
+   "kept_decode_ms_per_tok": 12.28928125
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Nim_Chimpsky",
+   "chop_ms": 5598,
+   "full_tok": 6238,
+   "full_prefill_ms": 5046.12,
+   "kept_tok": 240,
+   "kept_prefill_ms": 330.043,
+   "full_decode_ms_per_tok": 15.57871875,
+   "kept_decode_ms_per_tok": 15.535171875
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Sydney_Peace_Prize",
+   "chop_ms": 5718,
+   "full_tok": 4168,
+   "full_prefill_ms": 3380.525,
+   "kept_tok": 225,
+   "kept_prefill_ms": 329.648,
+   "full_decode_ms_per_tok": 11.185625,
+   "kept_decode_ms_per_tok": 15.38565625
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Barack_Obama",
+   "chop_ms": 5025,
+   "full_tok": 6391,
+   "full_prefill_ms": 5171.737,
+   "kept_tok": 209,
+   "kept_prefill_ms": 344.558,
+   "full_decode_ms_per_tok": 11.219859375,
+   "kept_decode_ms_per_tok": 10.7654375
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/King_Kong_(1976_film)",
+   "chop_ms": 5736,
+   "full_tok": 5863,
+   "full_prefill_ms": 4701.6,
+   "kept_tok": 375,
+   "kept_prefill_ms": 451.047,
+   "full_decode_ms_per_tok": 15.227515625,
+   "kept_decode_ms_per_tok": 12.66046875
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/King_Kong_(2005_film)",
+   "chop_ms": 5309,
+   "full_tok": 5718,
+   "full_prefill_ms": 4601.629,
+   "kept_tok": 273,
+   "kept_prefill_ms": 363.047,
+   "full_decode_ms_per_tok": 13.951078125,
+   "kept_decode_ms_per_tok": 13.67559375
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/1st_Hollywood_Critics_Association_TV_Awards",
+   "chop_ms": 4471,
+   "full_tok": 5106,
+   "full_prefill_ms": 4116.326,
+   "kept_tok": 254,
+   "kept_prefill_ms": 337.218,
+   "full_decode_ms_per_tok": 13.454515625,
+   "kept_decode_ms_per_tok": 15.2405625
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Cross-country_skiing_at_the_2002_Winter_Olympics_%E2%80%93_Men%27s_15_kilometre_classical",
+   "chop_ms": 4102,
+   "full_tok": 1910,
+   "full_prefill_ms": 1626.37,
+   "kept_tok": 736,
+   "kept_prefill_ms": 724.108,
+   "full_decode_ms_per_tok": 10.937171875,
+   "kept_decode_ms_per_tok": 11.142
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Cross-country_skiing_at_the_2006_Winter_Olympics_%E2%80%93_Men%27s_15_kilometre_classical",
+   "chop_ms": 8989,
+   "full_tok": 3340,
+   "full_prefill_ms": 2754.432,
+   "kept_tok": 386,
+   "kept_prefill_ms": 432.193,
+   "full_decode_ms_per_tok": 11.651765625,
+   "kept_decode_ms_per_tok": 13.5545
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Zebra",
+   "chop_ms": 4312,
+   "full_tok": 6128,
+   "full_prefill_ms": 4911.885,
+   "kept_tok": 294,
+   "kept_prefill_ms": 396.452,
+   "full_decode_ms_per_tok": 14.053890625,
+   "kept_decode_ms_per_tok": 12.477921875
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Hippopotamus",
+   "chop_ms": 4800,
+   "full_tok": 6328,
+   "full_prefill_ms": 5122.387,
+   "kept_tok": 263,
+   "kept_prefill_ms": 378.822,
+   "full_decode_ms_per_tok": 14.18171875,
+   "kept_decode_ms_per_tok": 15.36409375
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Giraffe",
+   "chop_ms": 5876,
+   "full_tok": 6663,
+   "full_prefill_ms": 5360.637,
+   "kept_tok": 287,
+   "kept_prefill_ms": 388.321,
+   "full_decode_ms_per_tok": 14.6794375,
+   "kept_decode_ms_per_tok": 15.33278125
+  },
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Giraffe&format=json&formatversion=2",
+   "chop_ms": 3561,
+   "full_tok": 5577,
+   "full_prefill_ms": 4549.055,
+   "kept_tok": 346,
+   "kept_prefill_ms": 464.921,
+   "full_decode_ms_per_tok": 15.615609375,
+   "kept_decode_ms_per_tok": 10.425875
+  },
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&section=0&titles=Hippopotamus&format=json&formatversion=2",
+   "chop_ms": 4140,
+   "full_tok": 5645,
+   "full_prefill_ms": 4575.059,
+   "kept_tok": 408,
+   "kept_prefill_ms": 492.554,
+   "full_decode_ms_per_tok": 14.03903125,
+   "kept_decode_ms_per_tok": 9.2613125
+  },
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Zebra&format=json&formatversion=2",
+   "chop_ms": 4028,
+   "full_tok": 5368,
+   "full_prefill_ms": 4322.674,
+   "kept_tok": 138,
+   "kept_prefill_ms": 269.833,
+   "full_decode_ms_per_tok": 15.660890625,
+   "kept_decode_ms_per_tok": 11.453296875
+  },
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Giraffe&prop=wikitext&section=12&format=json&formatversion=2",
+   "chop_ms": 4052,
+   "full_tok": 2090,
+   "full_prefill_ms": 1750.797,
+   "kept_tok": 197,
+   "kept_prefill_ms": 304.403,
+   "full_decode_ms_per_tok": 13.03559375,
+   "kept_decode_ms_per_tok": 11.57590625
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Scream_(1996_film)",
+   "chop_ms": 4125,
+   "full_tok": 5787,
+   "full_prefill_ms": 4707.042,
+   "kept_tok": 314,
+   "kept_prefill_ms": 399.536,
+   "full_decode_ms_per_tok": 15.173359375,
+   "kept_decode_ms_per_tok": 14.069140625
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/The_Craft_(1996_film)",
+   "chop_ms": 4236,
+   "full_tok": 5964,
+   "full_prefill_ms": 4786.76,
+   "kept_tok": 258,
+   "kept_prefill_ms": 348.689,
+   "full_decode_ms_per_tok": 15.0878125,
+   "kept_decode_ms_per_tok": 12.58534375
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Neil_Newbon",
+   "chop_ms": 5807,
+   "full_tok": 3953,
+   "full_prefill_ms": 3261.209,
+   "kept_tok": 243,
+   "kept_prefill_ms": 352.514,
+   "full_decode_ms_per_tok": 13.718609375,
+   "kept_decode_ms_per_tok": 12.15234375
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Komodo_National_Park",
+   "chop_ms": 4933,
+   "full_tok": 5896,
+   "full_prefill_ms": 4816.765,
+   "kept_tok": 424,
+   "kept_prefill_ms": 498.874,
+   "full_decode_ms_per_tok": 13.456890625,
+   "kept_decode_ms_per_tok": 10.95115625
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Sailor_Moon",
+   "chop_ms": 4737,
+   "full_tok": 6339,
+   "full_prefill_ms": 5109.155,
+   "kept_tok": 112,
+   "kept_prefill_ms": 244.546,
+   "full_decode_ms_per_tok": 13.066609375,
+   "kept_decode_ms_per_tok": 13.229765625
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Wedding_Peach",
+   "chop_ms": 5260,
+   "full_tok": 7374,
+   "full_prefill_ms": 5982.794,
+   "kept_tok": 263,
+   "kept_prefill_ms": 363.063,
+   "full_decode_ms_per_tok": 19.535375,
+   "kept_decode_ms_per_tok": 15.376359375
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Tokyo_Mew_Mew",
+   "chop_ms": 4501,
+   "full_tok": 6191,
+   "full_prefill_ms": 5017.835,
+   "kept_tok": 149,
+   "kept_prefill_ms": 295.506,
+   "full_decode_ms_per_tok": 14.04165625,
+   "kept_decode_ms_per_tok": 15.524125
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Dallas_Stars",
+   "chop_ms": 4581,
+   "full_tok": 5921,
+   "full_prefill_ms": 4754.073,
+   "kept_tok": 463,
+   "kept_prefill_ms": 520.405,
+   "full_decode_ms_per_tok": 13.291765625,
+   "kept_decode_ms_per_tok": 13.313953125
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_best-selling_albums",
+   "chop_ms": 6289,
+   "full_tok": 8076,
+   "full_prefill_ms": 6515.789,
+   "kept_tok": 244,
+   "kept_prefill_ms": 345.651,
+   "full_decode_ms_per_tok": 15.157609375,
+   "kept_decode_ms_per_tok": 15.319296875
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Supernatural_(Santana_album)",
+   "chop_ms": 4594,
+   "full_tok": 6403,
+   "full_prefill_ms": 5142.364,
+   "kept_tok": 237,
+   "kept_prefill_ms": 337.508,
+   "full_decode_ms_per_tok": 11.5976875,
+   "kept_decode_ms_per_tok": 14.768109375
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Erica_Rose_(television_personality)",
+   "chop_ms": 4347,
+   "full_tok": 2313,
+   "full_prefill_ms": 1932.358,
+   "kept_tok": 391,
+   "kept_prefill_ms": 461.627,
+   "full_decode_ms_per_tok": 13.316859375,
+   "kept_decode_ms_per_tok": 15.93353125
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/The_Bachelor_(season_14)",
+   "chop_ms": 5268,
+   "full_tok": 6574,
+   "full_prefill_ms": 5307.744,
+   "kept_tok": 338,
+   "kept_prefill_ms": 394.26,
+   "full_decode_ms_per_tok": 14.55021875,
+   "kept_decode_ms_per_tok": 13.151375
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Bro%27Town",
+   "chop_ms": 4598,
+   "full_tok": 6188,
+   "full_prefill_ms": 4945.226,
+   "kept_tok": 285,
+   "kept_prefill_ms": 368.134,
+   "full_decode_ms_per_tok": 11.104640625,
+   "kept_decode_ms_per_tok": 15.183484375
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Outrageous_Fortune_(TV_series)",
+   "chop_ms": 4946,
+   "full_tok": 6211,
+   "full_prefill_ms": 5013.564,
+   "kept_tok": 283,
+   "kept_prefill_ms": 428.418,
+   "full_decode_ms_per_tok": 11.815890625,
+   "kept_decode_ms_per_tok": 18.6248125
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/William_IV_of_the_United_Kingdom",
+   "chop_ms": 4464,
+   "full_tok": 5870,
+   "full_prefill_ms": 6711.139,
+   "kept_tok": 447,
+   "kept_prefill_ms": 537.149,
+   "full_decode_ms_per_tok": 13.989921875,
+   "kept_decode_ms_per_tok": 11.546828125
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Nineteen_Eighty-Four",
+   "chop_ms": 4642,
+   "full_tok": 5767,
+   "full_prefill_ms": 5574.038,
+   "kept_tok": 225,
+   "kept_prefill_ms": 354.69,
+   "full_decode_ms_per_tok": 15.2905625,
+   "kept_decode_ms_per_tok": 13.967203125
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Google",
+   "chop_ms": 5906,
+   "full_tok": 6386,
+   "full_prefill_ms": 5193.78,
+   "kept_tok": 290,
+   "kept_prefill_ms": 362.861,
+   "full_decode_ms_per_tok": 17.323140625,
+   "kept_decode_ms_per_tok": 15.14790625
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Pedro_Pablo_Ram%C3%ADrez",
+   "chop_ms": 6430,
+   "full_tok": 2992,
+   "full_prefill_ms": 2494.351,
+   "kept_tok": 486,
+   "kept_prefill_ms": 543.133,
+   "full_decode_ms_per_tok": 14.637,
+   "kept_decode_ms_per_tok": 13.198
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_vetoed_United_Nations_Security_Council_resolutions",
+   "chop_ms": 7864,
+   "full_tok": 6644,
+   "full_prefill_ms": 5281.262,
+   "kept_tok": 837,
+   "kept_prefill_ms": 776.597,
+   "full_decode_ms_per_tok": 10.068484375,
+   "kept_decode_ms_per_tok": 13.97846875
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Joseph_Stalin",
+   "chop_ms": 5997,
+   "full_tok": 6877,
+   "full_prefill_ms": 5597.218,
+   "kept_tok": 302,
+   "kept_prefill_ms": 384.752,
+   "full_decode_ms_per_tok": 11.282296875,
+   "kept_decode_ms_per_tok": 18.8425625
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Commonwealth_of_Nations",
+   "chop_ms": 3593,
+   "full_tok": 5812,
+   "full_prefill_ms": 4717.62,
+   "kept_tok": 525,
+   "kept_prefill_ms": 617.846,
+   "full_decode_ms_per_tok": 14.610546875,
+   "kept_decode_ms_per_tok": 16.406546875
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Commonwealth_of_Nations#Members",
+   "chop_ms": 3543,
+   "full_tok": 5812,
+   "full_prefill_ms": 4650.54,
+   "kept_tok": 591,
+   "kept_prefill_ms": 609.538,
+   "full_decode_ms_per_tok": 12.653375,
+   "kept_decode_ms_per_tok": 9.82621875
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Togo",
+   "chop_ms": 4870,
+   "full_tok": 6964,
+   "full_prefill_ms": 5591.026,
+   "kept_tok": 330,
+   "kept_prefill_ms": 414.205,
+   "full_decode_ms_per_tok": 17.13084375,
+   "kept_decode_ms_per_tok": 13.4833125
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Member_states_of_the_Commonwealth_of_Nations",
+   "chop_ms": 4814,
+   "full_tok": 5691,
+   "full_prefill_ms": 4579.647,
+   "kept_tok": 359,
+   "kept_prefill_ms": 435.115,
+   "full_decode_ms_per_tok": 13.4225,
+   "kept_decode_ms_per_tok": 16.348125
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Head_of_the_Commonwealth",
+   "chop_ms": 4663,
+   "full_tok": 5931,
+   "full_prefill_ms": 4752.901,
+   "kept_tok": 321,
+   "kept_prefill_ms": 382.048,
+   "full_decode_ms_per_tok": 15.269546875,
+   "kept_decode_ms_per_tok": 13.501265625
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Philadelphia_Waterdogs",
+   "chop_ms": 5495,
+   "full_tok": 6205,
+   "full_prefill_ms": 5000.473,
+   "kept_tok": 191,
+   "kept_prefill_ms": 322.677,
+   "full_decode_ms_per_tok": 13.980578125,
+   "kept_decode_ms_per_tok": 16.130625
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Joel_McHale",
+   "chop_ms": 6560,
+   "full_tok": 6556,
+   "full_prefill_ms": 5208.041,
+   "kept_tok": 273,
+   "kept_prefill_ms": 366.15,
+   "full_decode_ms_per_tok": 14.91390625,
+   "kept_decode_ms_per_tok": 12.519765625
+  },
+  {
+   "url": "https://en.wikipedia.org/w/index.php?search=Mossi+king+Thailand&title=Special:Search&fulltext=1",
+   "chop_ms": 6989,
+   "full_tok": 3277,
+   "full_prefill_ms": 2677.668,
+   "kept_tok": 374,
+   "kept_prefill_ms": 410.185,
+   "full_decode_ms_per_tok": 14.4903125,
+   "kept_decode_ms_per_tok": 19.274046875
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_rulers_of_Wogodogo",
+   "chop_ms": 7114,
+   "full_tok": 3114,
+   "full_prefill_ms": 2539.157,
+   "kept_tok": 306,
+   "kept_prefill_ms": 424.596,
+   "full_decode_ms_per_tok": 15.1666875,
+   "kept_decode_ms_per_tok": 14.41684375
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Azamat_Satybaldy",
+   "chop_ms": 4278,
+   "full_tok": 2209,
+   "full_prefill_ms": 1826.319,
+   "kept_tok": 228,
+   "kept_prefill_ms": 309.784,
+   "full_decode_ms_per_tok": 14.614046875,
+   "kept_decode_ms_per_tok": 15.09353125
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Trace_Gas_Orbiter",
+   "chop_ms": 5706,
+   "full_tok": 6291,
+   "full_prefill_ms": 5043.231,
+   "kept_tok": 290,
+   "kept_prefill_ms": 363.939,
+   "full_decode_ms_per_tok": 12.083734375,
+   "kept_decode_ms_per_tok": 14.6240625
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Elizabeth_Ann",
+   "chop_ms": 3149,
+   "full_tok": 1809,
+   "full_prefill_ms": 1565.56,
+   "kept_tok": 215,
+   "kept_prefill_ms": 298.068,
+   "full_decode_ms_per_tok": 12.021640625,
+   "kept_decode_ms_per_tok": 15.39603125
+  },
+  {
+   "url": "https://viagenpets.com/about/",
+   "chop_ms": 3953,
+   "full_tok": 3318,
+   "full_prefill_ms": 2650.853,
+   "kept_tok": 373,
+   "kept_prefill_ms": 384.68,
+   "full_decode_ms_per_tok": 14.639671875,
+   "kept_decode_ms_per_tok": 14.92025
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro",
+   "chop_ms": 5035,
+   "full_tok": 6637,
+   "full_prefill_ms": 5190.844,
+   "kept_tok": 286,
+   "kept_prefill_ms": 317.055,
+   "full_decode_ms_per_tok": 14.07853125,
+   "kept_decode_ms_per_tok": 13.641234375
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Katahdin",
+   "chop_ms": 5201,
+   "full_tok": 6630,
+   "full_prefill_ms": 5187.313,
+   "kept_tok": 373,
+   "kept_prefill_ms": 377.915,
+   "full_decode_ms_per_tok": 15.739859375,
+   "kept_decode_ms_per_tok": 10.624953125
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Ben_Cardin",
+   "chop_ms": 4641,
+   "full_tok": 5614,
+   "full_prefill_ms": 4416.112,
+   "kept_tok": 157,
+   "kept_prefill_ms": 230.421,
+   "full_decode_ms_per_tok": 14.411171875,
+   "kept_decode_ms_per_tok": 14.685875
+  }
+ ]
+}
